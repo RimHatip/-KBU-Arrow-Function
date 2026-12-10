@@ -1,0 +1,17 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px;
+
+}
+
+input {
+  margin-bottom: 3px;
+}
+
+button {
+  margin-top: 2px;
+}
+
+hr {
+  margin: 5px;
+}

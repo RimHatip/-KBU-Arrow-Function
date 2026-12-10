@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arrow Function Ödevi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 style="color: rgb(77, 0, 0);">Arrow Function  Ödevi</h1>
+<hr>
+
+  <div>
+    <h2 style="color: rgb(3, 3, 85);"> Döviz Hesaplama</h2>
+    <label>Para (TL): <input type="text" id="s1-tl" step="any"></label><br>
+    <label>Dolar kuru (TL): <input type="text" id="s1-kur" step="any"></label>
+    <button type="button" id="btn-1">Hesapla</button>
+    <p id="sonuc-1"></p>
+  </div>
+  <hr>
+
+  <div>
+    <h2 style="color: rgb(3, 3, 85);" > KDV'li Fiyat Hesaplama</h2>
+    <label>Ürün fiyatı (TL): <input type="text" id="s2-fiyat" step="any"></label><br>
+    <label>KDV oranı (%): <input type="text" id="s2-kdv" step="any"></label>
+    <button type="button" id="btn-2">Hesapla</button>
+    <p id="sonuc-2"></p>
+  </div>
+  <hr>
+ 
+  <div>
+    <h2 style="color: rgb(3, 3, 85);"> İndirimli Fiyat Hesaplama</h2>
+    <label>Ürün fiyatı (TL): <input type="text" id="s3-fiyat" step="any"></label><br>
+    <label>İndirim oranı (%): <input type="text" id="s3-oran" step="any"></label>
+    <button type="button" id="btn-3">Hesapla</button>
+    <p id="sonuc-3"></p>
+  </div>
+  <hr>
+
+
+  <div>
+    <h2 style="color: rgb(3, 3, 85);" >Yakıt Maliyeti Hesaplama</h2>
+    <label>Mesafe (km): <input type="number" id="s4-mesafe" step="any"></label><br>
+    <label>100 km'de tüketim (litre): <input type="text" id="s4-tuketim" step="any"></label><br>
+    <label>Yakıt litre fiyatı (TL): <input type="text" id="s4-fiyat" step="any"></label>
+    <button type="button" id="btn-4">Hesapla</button>
+    <p id="sonuc-4"></p>
+  </div>
+  <hr>
+
+  <div>
+    <h2 tyle="color: rgb(3, 3, 85);" > Elektrik Faturası Hesaplama</h2>
+    <label>Tüketim (kWh): <input type="text" id="s5-kwh" step="any"></label><br>
+    <label>1 kWh ücreti (TL): <input type="text" id="s5-birim" step="any"></label>
+    <button type="button" id="btn-5">Hesapla</button>
+    <p id="sonuc-5"></p>
+  </div>
+  <hr>
+
+  <div>
+    <h2 style="color: rgb(3, 3, 85);"> Kargo Ücreti Hesaplama</h2>
+    <label>Sepet tutarı (TL): <input type="text" id="s6-sepet" step="any"></label>
+    <button type="button" id="btn-6">Hesapla</button>
+    <p id="sonuc-6"></p>
+  </div>
+  <hr>
+
+  <div>
+    <h2 style="color: rgb(3, 3, 85);" > Otopark Ücreti Hesaplama</h2>
+    <label>Kalınan süre (saat): <input type="text" id="s7-saat" step="any"></label>
+    <button type="button" id="btn-7">Hesapla</button>
+    <p id="sonuc-7"></p>
+  </div>
+  <hr>
+
+  <div>
+    <h2 style="color: rgb(3, 3, 85);" >İnternet Paketi Kullanım Kontrolü</h2>
+    <label>Aylık paket (GB): <input type="text" id="s8-paket" step="any"></label><br>
+    <label>Kullanılan (GB): <input type="text" id="s8-kullanilan" step="any"></label>
+    <button type="button" id="btn-8">Kontrol Et</button>
+    <p id="sonuc-8"></p>
+  </div>
+  <hr>
+
+  <div>
+    <h2 style="color: rgb(3, 3, 85);" > Taksi Ücreti Hesaplama</h2>
+    <label>Gidilen mesafe (km): <input type="text" id="s9-km" step="any"></label>
+    <button type="button" id="btn-9">Hesapla</button>
+    <p id="sonuc-9"></p>
+  </div>
+  <hr>
+<br>
+  <div>
+    <h2 style="color: rgb(3, 3, 85);"> Restoran Hesap Paylaştırma</h2>
+    <label>Hesap (TL): <input type="text" id="s10-hesap" step="any"></label><br>
+    <label>Bahşiş oranı (%): <input type="text" id="s10-bahsis" step="any"></label><br>
+    <label>Kişi sayısı: <input type="number" id="s10-kisi" step="1"></label>
+    <button type="button" id="btn-10">Hesapla</button>
+    <p id="sonuc-10"></p>
+  </div>
+
+  <script src="kod.js"></script>
+</body>
+</html>
